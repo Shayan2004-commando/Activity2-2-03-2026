@@ -8,9 +8,14 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Personal Details Form</h1>
-    <label for="name">Name:</label>
-    <input type="text" id="name" name="name"><br><br>
+    <h1>Personal Details Form  </h1>
+	  <form>
+		  <fieldset>
+			  <legend>Personal Information:</legend>
+			  <label>Full name:</label>
+			  <input type="text" id="fname" placeholder="Enter Name"><br><br>
+			 <label for="birthday">Birthday:</label>
+			  <input type="date" id="birthday" name="birthday"><br><br>
     <label for="email">Email:</label>
     <input type="email" id="email" name="email"><br><br>    
     <label for="age">Age:</label>
@@ -27,6 +32,7 @@
     <input type="checkbox" id="favorite-city" name="favorite-city">Paris<br><br>
     <input type="checkbox" id="favorite-city" name="favorite-city">Tokyo<br><br>
     <input type="submit" value="Submit">
+    </fieldset>
 </form>
 </body>
 </html>
